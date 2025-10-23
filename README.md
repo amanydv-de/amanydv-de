@@ -1,16 +1,31 @@
-## Hi there 👋
+## Hi there 👋, I am Aman Yadav
 
 <!--
-**amanydv-de/amanydv-de** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+*# 👋 Hi, I'm Aman Yadav  
 
-Here are some ideas to get you started:
+🚀 **Aspiring Python Developer | Backend Enthusiast | Tech Explorer**  
+💡 Passionate about building scalable backend systems and solving real-world problems through code.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+### 🧰 Tech Stack
+- 🐍 **Languages:** Python, C++, JavaScript  
+- 🧩 **Frameworks:** Flask, Django (Learning FastAPI)  
+- 🗄️ **Databases:** MySQL, MongoDB, SQLite   
+
+---
+
+### 🌱 Currently Learning
+- FastAPI & REST API Design  
+- System Design Basics  
+- DSA (Data Structures and Algorithms)
+
+
+
+### 📫 Connect With Me
+ [amanyadavv77@gmail.com](mailto:your@email.com)
+
+---
+
+⭐ *"Code. Learn. Build. Repeat."*
+
